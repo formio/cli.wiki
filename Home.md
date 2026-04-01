@@ -1,1 +1,1 @@
-Welcome to the cli wiki!
+# (empty)
